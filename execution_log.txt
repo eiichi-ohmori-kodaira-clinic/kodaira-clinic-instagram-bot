@@ -3211,3 +3211,22 @@
 [2026-11-30 13:12:13] No new unposted articles found matching latest date criteria (or post deletion detected). Skipping.
 [2026-11-30 13:12:16] === MODE: PUBLISH ===
 [2026-11-30 13:12:16] Pending posts list is empty.
+[2026-12-01 05:37:34] === MODE: PREPARE ===
+[2026-12-01 05:37:37] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2026-12-01 05:37:37] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2026-12-01 05:37:37] Scraping https://kodaira.clinic/...
+[2026-12-01 05:37:39] Found 52 articles.
+[2026-12-01 05:37:39] Current Max Site Dates: {'news': '2026-12-01', 'sugar': '2026-11-24'}
+[2026-12-01 05:37:39] Last Posted Dates: {'news': '2026-11-24', 'sugar': '2026-11-02'}
+[2026-12-01 05:37:39] Selected target news: '年末年始の診療について' (2026-12-01)
+[2026-12-01 05:37:39] Selected target sugar: '忘年会のあとに動悸がする？飲酒と不整脈の関係' (2026-11-24)
+[2026-12-01 05:37:39] Loaded font successfully: assets/fonts/DelaGothicOne-Regular.ttf (size: 89)
+[2026-12-01 05:37:39] Drew Dela Gothic One line '年末年始の診療につい' at x=95, y=724.52 with fill=(255, 120, 20)
+[2026-12-01 05:37:39] Drew Dela Gothic One line 'て' at x=495, y=842.0 with fill=(255, 120, 20)
+[2026-12-01 05:37:39] Created post image (news): post_news.jpg (final size: (1080, 1080))
+[2026-12-01 05:37:47] Loaded font successfully: assets/fonts/DelaGothicOne-Regular.ttf (size: 89)
+[2026-12-01 05:37:47] Loaded font successfully: assets/fonts/DelaGothicOne-Regular.ttf (size: 70)
+[2026-12-01 05:37:47] Drew Dela Gothic One line '忘年会のあとに動悸がする？' at x=84, y=706.6 with fill=(60, 165, 70)
+[2026-12-01 05:37:47] Drew Dela Gothic One line '飲酒と不整脈の関係' at x=223, y=799.0 with fill=(60, 165, 70)
+[2026-12-01 05:37:47] Created post image (sugar): post_sugar.jpg (final size: (1080, 1080))
+[2026-12-01 05:37:59] Prepared 2 pending posts in pending_posts.json
