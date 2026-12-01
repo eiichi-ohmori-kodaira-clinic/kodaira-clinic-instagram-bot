@@ -3230,3 +3230,31 @@
 [2026-12-01 05:37:47] Drew Dela Gothic One line '飲酒と不整脈の関係' at x=223, y=799.0 with fill=(60, 165, 70)
 [2026-12-01 05:37:47] Created post image (sugar): post_sugar.jpg (final size: (1080, 1080))
 [2026-12-01 05:37:59] Prepared 2 pending posts in pending_posts.json
+[2026-12-01 05:38:02] === MODE: PUBLISH ===
+[2026-12-01 05:38:02] Publishing 'news': '年末年始の診療について'...
+[2026-12-01 05:38:04] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2026-12-01 05:38:04] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2026-12-01 05:38:04] Checking credentials: IG_USER_ID exists=True, RESOLVED_TOKEN exists=True
+[2026-12-01 05:38:04] Publishing image to Instagram via Meta Graph API...
+[2026-12-01 05:38:04] Target IG_USER_ID: 17841469684858061
+[2026-12-01 05:38:04] Image URL: https://raw.githubusercontent.com/eiichi-ohmori-kodaira-clinic/kodaira-clinic-instagram-bot/main/post_news.jpg
+[2026-12-01 05:38:11] Container API Response: {'id': '17961331491322829'}
+[2026-12-01 05:38:11] Media container created successfully. ID: 17961331491322829
+[2026-12-01 05:38:17] Polling status (1/10): FINISHED (Full: {'id': '17961331491322829', 'status_code': 'FINISHED'})
+[2026-12-01 05:38:20] Publish API Response: {'id': '18113386991192986'}
+[2026-12-01 05:38:20] SUCCESS: Instagram post published! Post ID: 18113386991192986
+[2026-12-01 05:38:21] SUCCESS: Instagram Post Direct URL (Permalink): https://www.instagram.com/p/DgZPxWwm3zA/
+[2026-12-01 05:38:24] Publishing 'sugar': '忘年会のあとに動悸がする？飲酒と不整脈の関係'...
+[2026-12-01 05:38:25] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2026-12-01 05:38:25] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2026-12-01 05:38:25] Checking credentials: IG_USER_ID exists=True, RESOLVED_TOKEN exists=True
+[2026-12-01 05:38:25] Publishing image to Instagram via Meta Graph API...
+[2026-12-01 05:38:25] Target IG_USER_ID: 17841469684858061
+[2026-12-01 05:38:25] Image URL: https://raw.githubusercontent.com/eiichi-ohmori-kodaira-clinic/kodaira-clinic-instagram-bot/main/post_sugar.jpg
+[2026-12-01 05:38:32] Container API Response: {'id': '17961331533322829'}
+[2026-12-01 05:38:32] Media container created successfully. ID: 17961331533322829
+[2026-12-01 05:38:38] Polling status (1/10): FINISHED (Full: {'id': '17961331533322829', 'status_code': 'FINISHED'})
+[2026-12-01 05:38:42] Publish API Response: {'id': '18381491398214898'}
+[2026-12-01 05:38:42] SUCCESS: Instagram post published! Post ID: 18381491398214898
+[2026-12-01 05:38:42] SUCCESS: Instagram Post Direct URL (Permalink): https://www.instagram.com/p/DgZPz_Fm-45/
+[2026-12-01 05:38:45] Publish mode finished. Successfully published 2 posts.
