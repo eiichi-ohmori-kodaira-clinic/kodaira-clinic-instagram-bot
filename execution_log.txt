@@ -3471,3 +3471,18 @@
 [2026-12-16 04:12:47] Drew Dela Gothic One line '（SAS）' at x=328, y=799.0 with fill=(60, 165, 70)
 [2026-12-16 04:12:47] Created post image (sugar): post_sugar.jpg (final size: (1080, 1080))
 [2026-12-16 04:12:56] Prepared 1 pending posts in pending_posts.json
+[2026-12-16 04:13:12] === MODE: PUBLISH ===
+[2026-12-16 04:13:12] Publishing 'sugar': '糖尿病と睡眠時無呼吸症候群（SAS）'...
+[2026-12-16 04:13:13] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2026-12-16 04:13:13] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2026-12-16 04:13:13] Checking credentials: IG_USER_ID exists=True, RESOLVED_TOKEN exists=True
+[2026-12-16 04:13:13] Publishing image to Instagram via Meta Graph API...
+[2026-12-16 04:13:13] Target IG_USER_ID: 17841469684858061
+[2026-12-16 04:13:13] Image URL: https://raw.githubusercontent.com/eiichi-ohmori-kodaira-clinic/kodaira-clinic-instagram-bot/main/post_sugar.jpg
+[2026-12-16 04:13:21] Container API Response: {'id': '17963458026322829'}
+[2026-12-16 04:13:21] Media container created successfully. ID: 17963458026322829
+[2026-12-16 04:13:27] Polling status (1/10): FINISHED (Full: {'id': '17963458026322829', 'status_code': 'FINISHED'})
+[2026-12-16 04:13:29] Publish API Response: {'id': '18125472479055562'}
+[2026-12-16 04:13:29] SUCCESS: Instagram post published! Post ID: 18125472479055562
+[2026-12-16 04:13:29] SUCCESS: Instagram Post Direct URL (Permalink): https://www.instagram.com/p/Dg_t_IBl1Bk/
+[2026-12-16 04:13:32] Publish mode finished. Successfully published 1 posts.
