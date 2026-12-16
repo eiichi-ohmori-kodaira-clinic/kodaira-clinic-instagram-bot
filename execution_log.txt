@@ -3486,3 +3486,11 @@
 [2026-12-16 04:13:29] SUCCESS: Instagram post published! Post ID: 18125472479055562
 [2026-12-16 04:13:29] SUCCESS: Instagram Post Direct URL (Permalink): https://www.instagram.com/p/Dg_t_IBl1Bk/
 [2026-12-16 04:13:32] Publish mode finished. Successfully published 1 posts.
+[2026-12-16 19:21:45] === MODE: PREPARE ===
+[2026-12-16 19:21:47] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2026-12-16 19:21:47] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2026-12-16 19:21:47] Scraping https://kodaira.clinic/...
+[2026-12-16 19:21:49] Found 48 articles.
+[2026-12-16 19:21:49] Current Max Site Dates: {'news': '2026-12-01', 'sugar': '2026-12-14'}
+[2026-12-16 19:21:49] Last Posted Dates: {'news': '2026-12-01', 'sugar': '2026-12-14'}
+[2026-12-16 19:21:49] No new unposted articles found matching latest date criteria (or post deletion detected). Skipping.
