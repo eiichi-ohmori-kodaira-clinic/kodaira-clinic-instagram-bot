@@ -3554,3 +3554,5 @@
 [2026-12-18 19:35:29] Current Max Site Dates: {'news': '2026-12-01', 'sugar': '2026-12-14'}
 [2026-12-18 19:35:29] Last Posted Dates: {'news': '2026-12-01', 'sugar': '2026-12-14'}
 [2026-12-18 19:35:29] No new unposted articles found matching latest date criteria (or post deletion detected). Skipping.
+[2026-12-18 19:35:32] === MODE: PUBLISH ===
+[2026-12-18 19:35:32] Pending posts list is empty.
