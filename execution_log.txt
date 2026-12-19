@@ -3576,3 +3576,11 @@
 [2026-12-19 08:58:40] No new unposted articles found matching latest date criteria (or post deletion detected). Skipping.
 [2026-12-19 08:58:42] === MODE: PUBLISH ===
 [2026-12-19 08:58:42] Pending posts list is empty.
+[2026-12-19 14:56:53] === MODE: PREPARE ===
+[2026-12-19 14:56:54] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2026-12-19 14:56:55] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2026-12-19 14:56:55] Scraping https://kodaira.clinic/...
+[2026-12-19 14:56:56] Found 48 articles.
+[2026-12-19 14:56:56] Current Max Site Dates: {'news': '2026-12-01', 'sugar': '2026-12-14'}
+[2026-12-19 14:56:56] Last Posted Dates: {'news': '2026-12-01', 'sugar': '2026-12-14'}
+[2026-12-19 14:56:56] No new unposted articles found matching latest date criteria (or post deletion detected). Skipping.
