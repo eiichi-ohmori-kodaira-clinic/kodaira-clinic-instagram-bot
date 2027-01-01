@@ -3950,3 +3950,15 @@
 [2026-12-31 21:15:28] No new unposted articles found matching latest date criteria (or post deletion detected). Skipping.
 [2026-12-31 21:15:30] === MODE: PUBLISH ===
 [2026-12-31 21:15:30] Pending posts list is empty.
+[2027-01-01 10:49:58] === MODE: PREPARE ===
+[2027-01-01 10:50:00] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2027-01-01 10:50:00] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2027-01-01 10:50:00] Scraping https://kodaira.clinic/...
+[2027-01-01 10:50:02] Found 50 articles.
+[2027-01-01 10:50:02] Current Max Site Dates: {'news': '2027-01-01', 'sugar': '2026-12-21'}
+[2027-01-01 10:50:02] Last Posted Dates: {'news': '2026-12-26', 'sugar': '2026-12-21'}
+[2027-01-01 10:50:02] Selected target news: '年始のご挨拶' (2027-01-01)
+[2027-01-01 10:50:02] Loaded font successfully: assets/fonts/DelaGothicOne-Regular.ttf (size: 89)
+[2027-01-01 10:50:02] Drew Dela Gothic One line '年始のご挨拶' at x=273, y=783.26 with fill=(255, 120, 20)
+[2027-01-01 10:50:02] Created post image (news): post_news.jpg (final size: (1080, 1080))
+[2027-01-01 10:50:08] Prepared 1 pending posts in pending_posts.json
