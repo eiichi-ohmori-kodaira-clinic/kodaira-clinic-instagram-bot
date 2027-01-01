@@ -3962,3 +3962,18 @@
 [2027-01-01 10:50:02] Drew Dela Gothic One line '年始のご挨拶' at x=273, y=783.26 with fill=(255, 120, 20)
 [2027-01-01 10:50:02] Created post image (news): post_news.jpg (final size: (1080, 1080))
 [2027-01-01 10:50:08] Prepared 1 pending posts in pending_posts.json
+[2027-01-01 10:50:10] === MODE: PUBLISH ===
+[2027-01-01 10:50:10] Publishing 'news': '年始のご挨拶'...
+[2027-01-01 10:50:12] Extracted never-expiring Page Access Token via matched IG account (Page ID: 1275271822340651).
+[2027-01-01 10:50:12] Saved newly extracted never-expiring Page Access Token to token_store.json.
+[2027-01-01 10:50:12] Checking credentials: IG_USER_ID exists=True, RESOLVED_TOKEN exists=True
+[2027-01-01 10:50:12] Publishing image to Instagram via Meta Graph API...
+[2027-01-01 10:50:12] Target IG_USER_ID: 17841469684858061
+[2027-01-01 10:50:12] Image URL: https://raw.githubusercontent.com/eiichi-ohmori-kodaira-clinic/kodaira-clinic-instagram-bot/main/post_news.jpg
+[2027-01-01 10:50:20] Container API Response: {'id': '17965686936322829'}
+[2027-01-01 10:50:20] Media container created successfully. ID: 17965686936322829
+[2027-01-01 10:50:25] Polling status (1/10): FINISHED (Full: {'id': '17965686936322829', 'status_code': 'FINISHED'})
+[2027-01-01 10:50:29] Publish API Response: {'id': '18126948074611925'}
+[2027-01-01 10:50:29] SUCCESS: Instagram post published! Post ID: 18126948074611925
+[2027-01-01 10:50:29] SUCCESS: Instagram Post Direct URL (Permalink): https://www.instagram.com/p/DhpoImqjahC/
+[2027-01-01 10:50:32] Publish mode finished. Successfully published 1 posts.
